@@ -1,10 +1,10 @@
 # ScreenOut
 
-> An unlisted telephone line that rings when you've been locked onto a screen too long — putting a nameless historical mind on the line with an urgent pretext, live real-world news, and a hidden physical break.
+> A mystery phone line that rings when you've been locked onto a screen too long — putting a nameless historical mind on the line with an urgent pretext, live real-world news, and a hidden physical break.
 
 **Entry for the Twilio Voice AI Hackathon — Track 2: The Voice-First NPC.**
 
-ScreenOut is an anti-addiction voice agent that refuses to live inside the screen you're ignoring. It never mentions screen time, wellness, or breaks. Instead, a public-domain historical mind calls your real phone with an urgent in-world pretext, weaves a verified live headline into the conversation through their era's worldview, gets you standing, walking, and looking out a window — then hangs up on you within two minutes so you go back to work refreshed.
+ScreenOut is an anti-addiction voice agent that helps you regain concentration and refresh yourself during long study or development sessions — and intercepts doomscrolling — without ever living inside the screen it's rescuing you from. It never mentions screen time, wellness, or breaks. Instead, a public-domain historical mind calls your real phone with an urgent in-world pretext, weaves a verified live headline into the conversation through their era's worldview, gets you standing, walking, and looking out a window — then hangs up on you within two minutes so you go back to work refreshed.
 
 The reveal — who called, the real headline they slipped in, and the physical resets you completed — lands on a pure-black web dashboard the moment you hang up. No SMS. No nagging. No name until the line goes dead.
 

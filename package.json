@@ -2,7 +2,7 @@
   "name": "screenout",
   "version": "0.1.0",
   "private": true,
-  "description": "An unlisted telephone line that rings when you've been locked onto a screen too long. Twilio Voice AI Hackathon, Track 2: The Voice-First NPC.",
+  "description": "A mystery phone line that rings when you've been locked onto a screen too long — helping you regain concentration, refresh, and stop doomscrolling. Twilio Voice AI Hackathon, Track 2: The Voice-First NPC.",
   "type": "module",
   "engines": {
     "node": ">=22"

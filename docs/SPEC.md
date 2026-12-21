@@ -35,6 +35,10 @@ fallback bank, SQLite persistence, hashed caller memory, rate limiting.
 Exactly four. Quality over quantity is deliberate; do not add triggers for the
 hackathon.
 
+The `1 Hour` in the button label is the default intervention threshold —
+rationale in `docs/VISION.md` ("Why One Hour"). The production watcher makes
+it user-configurable; the MVP label stays fixed for demo clarity.
+
 ## 4. Functional Requirements
 
 ### Trigger & countdown

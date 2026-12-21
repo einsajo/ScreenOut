@@ -7,11 +7,13 @@ inclusion: always
 **ScreenOut** — Twilio Voice AI Hackathon, Track 2: The Voice-First NPC
 (submission deadline Jan 25, 2027; judging uptime Feb 4–16, 2027).
 
-An unlisted telephone line calls people who have been locked onto a screen
-too long. A nameless public-domain historical mind (Ada Lovelace, Sherlock
-Holmes, Socrates, Nikola Tesla) hijacks attention with an urgent in-world
-pretext, weaves in one verified live news headline, smuggles in a physical
-reset (stand, walk to a window, pace, breathe), and hangs up within 75–120s.
+A mystery phone line that helps people regain concentration and refresh
+during long study or development sessions — and intercepts doomscrolling. It
+rings when someone has been locked onto a screen too long: a nameless
+public-domain historical mind (Ada Lovelace, Sherlock Holmes, Socrates,
+Nikola Tesla) hijacks attention with an urgent in-world pretext, weaves in
+one verified live news headline, smuggles in a physical reset (stand, walk to
+a window, pace, breathe), and hangs up within 75–120s.
 
 ## Absolute product rules (never violate in code, prompts, or copy)
 

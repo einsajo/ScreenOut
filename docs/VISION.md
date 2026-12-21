@@ -18,7 +18,7 @@ the user to resent and bypass it.
 ScreenOut moves the interruption off the screen entirely, onto the one channel
 people still answer with their body: **a ringing telephone.**
 
-An unlisted number calls you. A nameless historical mind is on the line —
+A mystery number calls you. A nameless historical mind is on the line —
 urgent, mid-scene, needing something from you: eyes at a window, a tie-breaker
 on a bet, a second opinion on a startling piece of news. You stand up. You walk.
 You look at something twenty meters away instead of forty centimeters. You
@@ -72,6 +72,16 @@ The watcher's privacy contract is the product's credibility:
 
 If the watcher ever needs a signal beyond continuous minutes + time bucket,
 that is a design bug. File it and remove it.
+
+## Why One Hour
+
+The MVP button reads **Trigger 1 Hour Screentime** because the product's
+audience is defined by 45–60+ minute continuous screen sessions: firing at
+sixty minutes catches the moment sustained attention curdles into
+doomscrolling or tunnel-vision debugging. Two hours would legitimize the
+exact pattern ScreenOut exists to break. The production watcher makes the
+threshold user-configurable (sane range 45–90 minutes); one hour remains the
+default and the demo narrative.
 
 ## Non-Goals
 
