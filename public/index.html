@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UNLISTED</title>
+    <meta name="description" content="An unlisted telephone line that rings when you've been locked onto a screen too long." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--
+      Design source of truth: docs/DESIGN.md.
+      Client rule (DESIGN §7): this page is a dumb renderer — every state
+      transition arrives over /ws/dashboard; countdown ticks are anchored to
+      the server's endsAt timestamp.
+      TODO(M4): wire all states per docs/DESIGN.md §3 and the reveal per §4.
+    -->
+    <header class="topbar">
+      <div>
+        <h1>UNLISTED</h1>
+        <p class="tagline">an unlisted number for overloaded eyes</p>
+      </div>
+      <div class="line-state" id="line-state">LINE: <span id="line-state-value">IDLE</span> <span class="dot" id="line-dot"></span></div>
+    </header>
+
+    <section class="banner" id="judge-banner">
+      DIAL-IN (JUDGES): <span id="dial-in-number">see deployment TWILIO_PHONE_NUMBER</span>
+      · WEB TRIGGER: <span id="trigger-url">this page</span>
+    </section>
+
+    <main class="grid">
+      <section class="panel" aria-labelledby="trigger-heading">
+        <h2 id="trigger-heading">YOUR NUMBER</h2>
+        <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+1 415 555 2671" aria-label="Your phone number (E.164)" />
+        <p class="hint" id="phone-hint">Full international format. Never stored — hashed and masked.</p>
+
+        <h2>WHAT ARE YOU DOING?</h2>
+        <div class="triggers" role="radiogroup" aria-label="Trigger reason">
+          <button class="trigger" data-trigger-id="coding-java" role="radio" aria-checked="false">CODING IN JAVA</button>
+          <button class="trigger" data-trigger-id="studying-ielts" role="radio" aria-checked="false">STUDYING FOR IELTS</button>
+          <button class="trigger" data-trigger-id="doomscrolling" role="radio" aria-checked="false">DOOMSCROLLING</button>
+          <button class="trigger" data-trigger-id="late-night-wfh" role="radio" aria-checked="false">LATE-NIGHT WFH</button>
+        </div>
+
+        <button id="fire" class="fire" disabled>TRIGGER 1 HOUR SCREENTIME</button>
+        <p class="error" id="form-error" role="alert" hidden></p>
+      </section>
+
+      <section class="panel console" id="console" data-state="idle" aria-live="polite">
+        <h2>CALL STATUS</h2>
+        <div class="console-body" id="console-body">
+          <p class="state-line" id="state-line">idle</p>
+          <p class="caller-line" id="caller-line">Caller: —</p>
+          <p class="timer-line" id="timer-line">--:--</p>
+          <ul class="chips" id="chips" hidden>
+            <li data-chip="physical">○ PHYSICAL RESET</li>
+            <li data-chip="farfield">○ FAR-FIELD / AWAY-DESK</li>
+            <li data-chip="news">○ HEADLINE WOVEN IN</li>
+          </ul>
+        </div>
+        <!-- Dossier reveal mounts here (DESIGN §4). -->
+        <div class="dossier" id="dossier" hidden></div>
+      </section>
+    </main>
+
+    <section class="panel recent" aria-labelledby="recent-heading">
+      <h2 id="recent-heading">RECENT UNLISTED CALLS</h2>
+      <ul id="recent-list"><li class="dim">none yet — the line is quiet</li></ul>
+    </section>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
