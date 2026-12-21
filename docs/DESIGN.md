@@ -28,7 +28,7 @@ plus one reveal animation.
 ```
 ┌──────────────────────────────────────────────────────────────────┐
 │ SCREENOUT                                         LINE: LIVE  ●  │
-│ a mystery line for overloaded eyes                             │
+│ a mystery line for overloaded eyes and minds                   │
 ├──────────────────────────────────────────────────────────────────┤
 │ DIAL-IN (JUDGES): {TWILIO_NUMBER}   ·   WEB TRIGGER: {BASE_URL}  │
 ├───────────────────────────────┬──────────────────────────────────┤

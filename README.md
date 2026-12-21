@@ -1,6 +1,6 @@
 # ScreenOut
 
-> A mystery phone line that rings when you've been locked onto a screen too long — putting a nameless historical mind on the line with an urgent pretext, live real-world news, and a hidden physical break.
+> A mystery phone line that rings when you've been locked onto a screen too long — putting a nameless historical mind on the line with an urgent pretext and live real-world news. The call is the break.
 
 **Entry for the Twilio Voice AI Hackathon — Track 2: The Voice-First NPC.**
 
