@@ -1,5 +1,5 @@
 /*
- * UNLISTED dashboard client. Dumb renderer (docs/DESIGN.md §7):
+ * ScreenOut dashboard client. Dumb renderer (docs/DESIGN.md §7):
  * all state transitions arrive over /ws/dashboard; this file owns only
  * form input, the client-side countdown tick (anchored to server endsAt),
  * and DOM updates.
@@ -72,7 +72,7 @@
 
     switch (state) {
       case 'countdown':
-        stateLine.textContent = 'Unlisted line routing… step away from your screen.';
+        stateLine.textContent = 'ScreenOut line routing… step away from your screen.';
         callerLine.textContent = 'Caller: —';
         break;
       case 'ringing':
@@ -103,7 +103,7 @@
   setInterval(function () {
     if (consolePanel.getAttribute('data-state') === 'countdown' && countdownEndsAt) {
       var remaining = Math.max(0, Math.ceil((countdownEndsAt - Date.now()) / 1000));
-      timerLine.textContent = 'Unlisted line routing in ' + remaining + 's… step away from your screen.';
+      timerLine.textContent = 'ScreenOut line routing in ' + remaining + 's… step away from your screen.';
       if (remaining === 0) countdownEndsAt = null;
     }
   }, 250);

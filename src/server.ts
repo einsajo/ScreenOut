@@ -238,5 +238,5 @@ setInterval(() => void pollNews(), config.news.refreshMinutes * 60_000).unref();
 
 server.listen(config.port, () => {
   // eslint-disable-next-line no-console
-  console.log(`unlisted listening on :${config.port} (live calls: ${hasLiveCallCredentials() ? 'configured' : 'NOT configured'})`);
+  console.log(`screenout listening on :${config.port} (live calls: ${hasLiveCallCredentials() ? 'configured' : 'NOT configured'})`);
 });

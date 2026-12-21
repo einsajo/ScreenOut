@@ -1,4 +1,4 @@
-# UNLISTED — Milestones
+# ScreenOut — Milestones
 
 | Milestone | Window | Theme |
 |---|---|---|
@@ -65,7 +65,7 @@ speakerphone with a walking-to-window beat and zero false interruptions.
 
 - [ ] Pure-black dashboard per `docs/DESIGN.md`: 4 triggers, 15s countdown,
       redacted live status, telemetry chips, animated dossier reveal,
-      Recent Unlisted Calls, dial-in banner
+      Recent ScreenOut Calls, dial-in banner
 - [ ] `/ws/dashboard` event feed; client as dumb renderer
 - [ ] Rate limits + E.164 validation + country-code toggle per SPEC §4
 - [ ] Snooze toggle honoring/canceling the 15-min retry

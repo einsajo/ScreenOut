@@ -51,7 +51,7 @@ export const config = {
   },
 
   db: {
-    path: optional('DATABASE_PATH', './data/unlisted.db'),
+    path: optional('DATABASE_PATH', './data/screenout.db'),
   },
 } as const;
 

@@ -1,4 +1,4 @@
-# UNLISTED — Dashboard Design
+# ScreenOut — Dashboard Design
 
 A minimalist late-night switchboard console. It should read as serious
 infrastructure, photograph beautifully in a split-screen demo, and never hint
@@ -27,8 +27,8 @@ plus one reveal animation.
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│ UNLISTED                                          LINE: LIVE  ●  │
-│ an unlisted number for overloaded eyes                           │
+│ SCREENOUT                                         LINE: LIVE  ●  │
+│ a mystery line for overloaded eyes and minds                   │
 ├──────────────────────────────────────────────────────────────────┤
 │ DIAL-IN (JUDGES): {TWILIO_NUMBER}   ·   WEB TRIGGER: {BASE_URL}  │
 ├───────────────────────────────┬──────────────────────────────────┤
@@ -46,7 +46,7 @@ plus one reveal animation.
 │  └─────────────┘└────────────┘│                                  │
 │  [ TRIGGER 1 HOUR SCREENTIME ]│                                  │
 ├───────────────────────────────┴──────────────────────────────────┤
-│  RECENT UNLISTED CALLS                                           │
+│  RECENT SCREENOUT CALLS                                          │
 │  •••42 · 01:42 · dossier sealed · 2h ago    [view]               │
 └──────────────────────────────────────────────────────────────────┘
 ```
@@ -60,14 +60,14 @@ idle → countdown → ringing → active_redacted → reveal
 | State | Console rendering |
 |---|---|
 | `idle` | Empty state, dim border, no timer |
-| `countdown` | Full-console takeover: 28px amber digits `15 → 0`, copy `"Unlisted line routing in {n}s… step away from your screen."`, thin amber progress hairline. **Zero persona hints.** Inputs locked. |
+| `countdown` | Full-console takeover: 28px amber digits `15 → 0`, copy `"ScreenOut line routing in {n}s… step away from your screen."`, thin amber progress hairline. **Zero persona hints.** Inputs locked. |
 | `ringing` | `Calling •••42…` pulsing amber dot |
 | `active_redacted` | Timer running; caller label fixed to `Caller: [UNKNOWN — LISTENING...]`; subtle audio-activity pulse (2px border flicker at low opacity); telemetry chips dim |
 | `reveal` | Dossier animation (below) |
 
 Error states (`failed`, `no_answer`, `snoozed`, `no_response`) render a
 single dim line in the console — no dossier animation, outcome noted in
-Recent Unlisted Calls.
+Recent ScreenOut Calls.
 
 ## 4. The Dossier Reveal
 
@@ -77,7 +77,7 @@ declassification stamp, not a modal.
 Sequence (≈1.2s total, staggered 150ms per block):
 
 1. Console border flashes emerald once.
-2. `UNLISTED CALL — DOSSIER` header types in.
+2. `SCREENOUT CALL — DOSSIER` header types in.
 3. Blocks stamp in with a slight translateY(4px) + opacity fade:
    - **CALLER IDENTIFIED** — name, 1-line bio, voice profile
    - **TALKTIME 01:42** · off-screen today: 23 min

@@ -56,7 +56,7 @@ export async function fetchFeed(feed: { category: NewsCategory; url: string; sou
   try {
     const res = await fetch(feed.url, {
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
-      headers: { 'user-agent': 'unlisted-news-poller/0.1 (+https://github.com/einsajo/ScreenOut)' },
+      headers: { 'user-agent': 'screenout-news-poller/0.1 (+https://github.com/einsajo/ScreenOut)' },
     });
     if (!res.ok) return null;
     return parseRss(await res.text(), feed.category, feed.sourceName);

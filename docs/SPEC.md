@@ -1,4 +1,4 @@
-# UNLISTED — Product Specification
+# ScreenOut — Product Specification
 
 Status: finalized for hackathon MVP. Changes require editing this document in
 the same commit as the code that implements them.
@@ -35,6 +35,10 @@ fallback bank, SQLite persistence, hashed caller memory, rate limiting.
 Exactly four. Quality over quantity is deliberate; do not add triggers for the
 hackathon.
 
+The `1 Hour` in the button label is the default intervention threshold —
+rationale in `docs/VISION.md` ("Why One Hour"). The production watcher makes
+it user-configurable; the MVP label stays fixed for demo clarity.
+
 ## 4. Functional Requirements
 
 ### Trigger & countdown
@@ -42,7 +46,7 @@ hackathon.
 - **FR-1** The dashboard shows a control labeled **Trigger 1 Hour Screentime**,
   a phone-number input, and the 4 trigger buttons from §3.
 - **FR-2** Clicking a trigger locks the UI into a 15-second countdown:
-  `"Unlisted line routing in 15s… step away from your screen."` The character
+  `"ScreenOut line routing in 15s… step away from your screen."` The character
   name, voice, and persona hints must not appear anywhere in the UI before the
   call ends.
 - **FR-3** At T=0 the server places the outbound call via the Twilio REST API,
@@ -100,7 +104,7 @@ hackathon.
 
 ### Post-call reveal
 
-- **FR-17** On hangup the dashboard animates the **Unlisted Call Dossier**:
+- **FR-17** On hangup the dashboard animates the **ScreenOut Call Dossier**:
   - caller identity: name, 1-line bio, voice profile used
   - actual talktime (e.g. `01:42`) and cumulative off-screen time today
   - **Did You Catch It?** — the exact real headline + publisher + outbound
@@ -119,7 +123,7 @@ hackathon.
   by SHA-256(salt + E.164). On repeat calls the character weaves in a subtle
   callback to the prior call.
 - **FR-21** Inbound dial-ins with no dashboard session appear on the "Recent
-  Unlisted Calls" feed with an anonymized tail code (`•••42`).
+  ScreenOut Calls" feed with an anonymized tail code (`•••42`).
 
 ### Inbound easter egg
 
@@ -183,7 +187,7 @@ idle → countdown → ringing → connected → in_progress → completed → r
 | Trigger spam from public link | FR-27 limits with clean 429 copy |
 | Invalid / non-E.164 number | Inline validation error before countdown starts |
 | Call exceeds 120s | FR-11 hard exit already fired; server force-ends |
-| Judge dials in directly | FR-22 random character; dossier via tail code on Recent Unlisted Calls |
+| Judge dials in directly | FR-22 random character; dossier via tail code on Recent ScreenOut Calls |
 
 ## 8. Acceptance Criteria
 
