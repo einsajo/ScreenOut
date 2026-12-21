@@ -1,4 +1,4 @@
-# UNLISTED — Architecture
+# ScreenOut — Architecture
 
 Single-process Node.js service. Twilio owns telephony; the service owns
 conversation state, pacing, news, memory, and the dashboard feed.

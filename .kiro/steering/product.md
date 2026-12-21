@@ -2,11 +2,10 @@
 inclusion: always
 ---
 
-# Product — UNLISTED
+# Product — ScreenOut
 
-Repo name is `ScreenOut`; the product is **UNLISTED** (Twilio Voice AI
-Hackathon, Track 2: The Voice-First NPC; submission Jan 25, 2027, judging
-uptime Feb 4–16, 2027).
+**ScreenOut** — Twilio Voice AI Hackathon, Track 2: The Voice-First NPC
+(submission deadline Jan 25, 2027; judging uptime Feb 4–16, 2027).
 
 An unlisted telephone line calls people who have been locked onto a screen
 too long. A nameless public-domain historical mind (Ada Lovelace, Sherlock

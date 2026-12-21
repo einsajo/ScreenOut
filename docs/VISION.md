@@ -1,4 +1,4 @@
-# UNLISTED — Vision
+# ScreenOut — Vision
 
 ## The Problem
 
@@ -15,7 +15,7 @@ the user to resent and bypass it.
 
 ## The Idea
 
-UNLISTED moves the interruption off the screen entirely, onto the one channel
+ScreenOut moves the interruption off the screen entirely, onto the one channel
 people still answer with their body: **a ringing telephone.**
 
 An unlisted number calls you. A nameless historical mind is on the line —

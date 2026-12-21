@@ -1,5 +1,5 @@
 {
-  "name": "unlisted",
+  "name": "screenout",
   "version": "0.1.0",
   "private": true,
   "description": "An unlisted telephone line that rings when you've been locked onto a screen too long. Twilio Voice AI Hackathon, Track 2: The Voice-First NPC.",
